@@ -1,0 +1,3 @@
+[![b](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![r](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/adzinsyariif/cat-review-human-1203/rank.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![w](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/adzinsyariif/cat-review-human-1203/reward.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
